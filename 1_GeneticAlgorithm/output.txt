@@ -1,0 +1,8 @@
+OPTIMAL WAREHOUSE PLACEMENT FOUND
+
+Binary Vector Selection : [0, 0, 1, 0, 1]
+Open Warehouse Sites    : [2, 4] (Total: 2/3)
+
+Fixed Opening Costs     : 200.00
+Total Transport Costs   : 551.29
+MINIMUM TOTAL LOGISTICS COST: 751.29

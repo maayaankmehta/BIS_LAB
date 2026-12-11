@@ -1,0 +1,62 @@
+Available airports: SEA, SFO, LAX, PHX, DEN, ORD, DFW, ATL, MIA, JFK, BOS
+Enter source airport (e.g., SEA): LAX
+Enter destination airport (e.g., MIA): MIA
+
+Finding optimal route from LAX to MIA...
+
+Iteration 01/50 | Best Distance: 2563 miles | Route: LAX -> PHX -> DFW -> ATL -> MIA
+Iteration 02/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 03/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 04/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 05/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 06/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 07/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 08/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 09/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 10/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 11/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 12/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 13/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 14/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 15/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 16/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 17/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 18/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 19/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 20/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 21/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 22/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 23/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 24/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 25/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 26/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 27/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 28/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 29/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 30/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 31/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 32/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 33/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 34/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 35/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 36/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 37/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 38/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 39/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 40/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 41/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 42/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 43/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 44/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 45/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 46/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 47/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 48/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 49/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+Iteration 50/50 | Best Distance: 2359 miles | Route: LAX -> PHX -> DFW -> MIA
+
+========================================
+FINAL RESULTS
+Best Route Found: LAX -> PHX -> DFW -> MIA
+Total Distance:   2359 miles
+========================================

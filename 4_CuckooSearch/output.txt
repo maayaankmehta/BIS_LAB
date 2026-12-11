@@ -1,0 +1,9 @@
+Enter total number of doctors: 15
+OPTIMAL DOCTOR ALLOCATION
+--------------------------------
+General Medicine : 6 doctors
+Cardiology       : 5 doctors
+Orthopedics      : 4 doctors
+--------------------------------
+Total Doctors    : 15
+Minimum Waiting Time Score: 53.0

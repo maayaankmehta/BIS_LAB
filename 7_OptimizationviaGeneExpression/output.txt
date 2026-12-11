@@ -1,0 +1,45 @@
+Enter number of employees: 6
+
+Enter employee 1 name: E1
+Enter available shift numbers: 1 2
+Enter preferred shift number: 2
+
+Enter employee 2 name: E2
+Enter available shift numbers: 1 3
+Enter preferred shift number: 3
+
+Enter employee 3 name: E3
+Enter available shift numbers: 2 3
+Enter preferred shift number: 2
+
+Enter employee 4 name: E4
+Enter available shift numbers: 1 2
+Enter preferred shift number: 1
+
+Enter employee 5 name: E5
+Enter available shift numbers: 2 3
+Enter preferred shift number: 3
+
+Enter employee 6 name: E6
+Enter available shift numbers: 1 3
+Enter preferred shift number: 1
+
+Employees required per shift: 2
+
+Enter population size: 20
+Enter number of generations: 100
+
+Enter crossover rate (0-1): 0.8
+Enter mutation rate (0-1): 0.1
+===== OPTIMIZED EMPLOYEE SCHEDULE =====
+
+Morning : E4, E6
+Evening : E1, E3
+Night   : E5, E2
+
+Fitness Score: 100.0
+Total Employees: 6
+Total Assigned: 6
+Unassigned Employees: 0
+
+=======================================

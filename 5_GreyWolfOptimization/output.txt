@@ -1,0 +1,27 @@
+Enter number of customers: 4
+
+Enter restaurant coordinates (x y):
+0 0
+
+Enter coordinates of Customer 1 (x y):
+2 3
+
+Enter coordinates of Customer 2 (x y):
+5 4
+
+Enter coordinates of Customer 3 (x y):
+1 6
+
+Enter coordinates of Customer 4 (x y):
+7 2
+
+Enter number of wolves (minimum 3): 8
+Enter maximum iterations: 100
+FOOD DELIVERY ROUTE OPTIMIZATION USING GWO
+
+----- OPTIMAL DELIVERY ROUTE -----
+
+Restaurant -> Customer 1 -> Customer 3
+-> Customer 2 -> Customer 4 -> Restaurant
+
+Minimum Delivery Distance: 21.35
